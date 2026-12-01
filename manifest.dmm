@@ -94,3 +94,4 @@ $include https://raw.githubusercontent.com/choco-technologies/dmnotify/refs/head
 $include https://raw.githubusercontent.com/choco-technologies/dmpca9557/refs/heads/main/manifest.dmm
 $include https://raw.githubusercontent.com/choco-technologies/dmgt911/refs/heads/main/manifest.dmm
 $include https://raw.githubusercontent.com/choco-technologies/dmpwm/refs/heads/main/manifest.dmm
+$include https://raw.githubusercontent.com/choco-technologies/dmvinput/refs/heads/main/manifest.dmm
