@@ -95,3 +95,4 @@ $include https://raw.githubusercontent.com/choco-technologies/dmpca9557/refs/hea
 $include https://raw.githubusercontent.com/choco-technologies/dmgt911/refs/heads/main/manifest.dmm
 $include https://raw.githubusercontent.com/choco-technologies/dmpwm/refs/heads/main/manifest.dmm
 $include https://raw.githubusercontent.com/choco-technologies/dmvinput/refs/heads/main/manifest.dmm
+$include https://raw.githubusercontent.com/choco-technologies/keyboard/refs/heads/main/manifest.dmm
