@@ -99,3 +99,4 @@ $include https://raw.githubusercontent.com/choco-technologies/dmvinput/refs/head
 $include https://raw.githubusercontent.com/choco-technologies/keyboard/refs/heads/main/manifest.dmm
 $include https://raw.githubusercontent.com/choco-technologies/terminal/refs/heads/main/manifest.dmm
 $include https://raw.githubusercontent.com/choco-technologies/dmcurl/refs/heads/main/manifest.dmm
+$include https://raw.githubusercontent.com/choco-technologies/system/refs/heads/main/manifest.dmm
