@@ -103,3 +103,4 @@ $include https://raw.githubusercontent.com/choco-technologies/dmcurl/refs/heads/
 $include https://raw.githubusercontent.com/choco-technologies/system/refs/heads/main/manifest.dmm
 $include https://raw.githubusercontent.com/choco-technologies/dmlibc/refs/heads/main/manifest.dmm
 $include https://raw.githubusercontent.com/choco-technologies/zip/refs/heads/main/manifest.dmm
+$include https://raw.githubusercontent.com/choco-technologies/wave/refs/heads/main/manifest.dmm
